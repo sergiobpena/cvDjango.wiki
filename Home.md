@@ -1,2 +1,2 @@
 
-#Proxecto de Django para xestión de CV
+# Proxecto de Django para xestión de CV
